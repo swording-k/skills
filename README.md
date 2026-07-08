@@ -8,6 +8,7 @@
 |---|---|---|
 | [authentic-course-lab](./skills/authentic-course-lab) | 大学课程实验助手：中英双语、可执行、可截屏 | `codex`, `claude`, `lab`, `course` |
 | [character-pet-director](./skills/character-pet-director) | 角色桌宠导演：先设计角色身份卡、9 行状态动作和 QA 规则，再配合 hatch-pet 生成 Codex 桌宠 | `codex`, `pet`, `character`, `hatch-pet` |
+| [personal-ip-blog-suite](./skills/personal-ip-blog-suite) | 个人 IP 数字基建：NotionNext 博客搭建 + 微信公众号/小红书/抖音多平台发布工作流 | `notionnext`, `wechat`, `blog`, `personal-ip`, `vercel` |
 
 ## 🚀 如何使用某个 skill
 
@@ -26,8 +27,7 @@ https://github.com/swording-k/skills/tree/main/skills/<skill-name>
 git clone --depth 1 --filter=blob:none --sparse https://github.com/swording-k/skills.git
 cd skills
 git sparse-checkout set skills/authentic-course-lab
-# 或：
-git sparse-checkout set skills/character-pet-director
+git sparse-checkout set skills/personal-ip-blog-suite
 ```
 
 ### 方式 3：git clone + cp
@@ -36,6 +36,7 @@ git sparse-checkout set skills/character-pet-director
 git clone https://github.com/swording-k/skills.git
 cp -r skills/authentic-course-lab ~/.claude/skills/   # 或 ~/.codex/skills/
 cp -r skills/character-pet-director ~/.codex/skills/
+cp -r skills/personal-ip-blog-suite ~/.workbuddy/skills/
 ```
 
 ## 📝 配置方式
