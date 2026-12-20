@@ -10,6 +10,7 @@
 | [character-pet-director](./skills/character-pet-director) | 角色桌宠导演：先设计角色身份卡、9 行状态动作和 QA 规则，再配合 hatch-pet 生成 Codex 桌宠 | `codex`, `pet`, `character`, `hatch-pet` |
 | [multi-model-orchestration](./skills/multi-model-orchestration) | 多模型协同编排 SOP：Antigravity 主控 + Orca Codex 分工调度 + Magpie 低成本模型分层与合并前审查 | `orchestration`, `orca`, `antigravity`, `codex`, `multi-model` |
 | [personal-ip-blog-suite](./skills/personal-ip-blog-suite) | 个人 IP 数字基建：NotionNext 博客搭建 + 微信公众号/小红书/抖音多平台发布工作流 | `notionnext`, `wechat`, `blog`, `personal-ip`, `vercel` |
+| [personal-ip-studio](./skills/personal-ip-studio) | 个人IP内容生产全流程：选题、母版、多平台适配、去AI味自检、发布核验 | `personal-ip`, `content`, `workflow`, `anti-ai` |
 
 ## 🚀 如何使用某个 skill
 
